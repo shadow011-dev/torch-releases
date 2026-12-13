@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/shadow011-dev/torch-releases/releases/latest/download/Torch.apk"><img src="https://img.shields.io/badge/DOWNLOAD_FOR_ANDROID-70D98B?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android" height="48"></a></p>
+
 <div align="center">
 
 <img src="screenshots/hero-v2.png" alt="Torch" width="100%">
